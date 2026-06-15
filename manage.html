@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>管理單字</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>管理單字</h1>
+      <nav>
+        <a href="index.html" class="btn">回到練習</a>
+      </nav>
+    </header>
+
+    <section class="manage">
+      <form id="word-form">
+        <label>英文單字<input type="text" id="english" required></label>
+        <label>翻譯<input type="text" id="translation"></label>
+        <label>詞性<input type="text" id="pos"></label>
+        <label>例句<textarea id="example"></textarea></label>
+        <label>字根 / 來源<textarea id="origin"></textarea></label>
+
+        <div class="form-actions">
+          <button type="button" id="auto-fill" class="btn">自動填入</button>
+          <button type="submit" class="btn primary">儲存</button>
+          <button type="button" id="clear" class="btn">清除</button>
+        </div>
+      </form>
+
+      <h2>已儲存單字</h2>
+      <ul id="word-list" class="word-list"></ul>
+    </section>
+  </main>
+
+  <script src="manage.js"></script>
+</body>
+</html>

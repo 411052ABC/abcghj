@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>背單字卡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>背單字卡</h1>
+      <nav>
+        <a href="manage.html" class="btn">管理單字</a>
+      </nav>
+    </header>
+
+    <section class="card-area">
+      <div id="card" class="card">
+        <div class="card-face card-front" id="card-front"></div>
+        <div class="card-face card-back" id="card-back"></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="prev" class="btn">上一張</button>
+      <button id="random" class="btn">隨機</button>
+      <button id="next" class="btn">下一張</button>
+    </section>
+
+    <footer class="hint">點擊卡片翻頁，或使用左右鍵切換單字。</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
